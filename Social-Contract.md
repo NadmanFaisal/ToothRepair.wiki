@@ -14,25 +14,25 @@
 </tr>
 <tr>
 <td>Nadman Abdullah Bin Faisal</td>
-<td>+46736773532</td>
+<td>N/A</td>
 <td>gusfaisna@student.gu.se</td>
 <td>Discord: @carbonated_waterrr</td>
 </tr>
 <tr>
 <td>Danis Music</td>
-<td>+46735459111</td>
+<td>N/A</td>
 <td>gusmusida@student.gu.se</td>
 <td>Discord: @danismusic</td>
 </tr>
 <tr>
 <td>Mohamed Taha Jasser</td>
-<td>+46793582382</td>
+<td>N/A</td>
 <td>gusjasmoa@student.gu.se</td>
 <td>Discord: @mohd1479</td>
 </tr>
 <tr>
 <td>Vaibhav Puram</td>
-<td>+46725200142</td>
+<td>N/A</td>
 <td>guspurva@student.gu.se</td>
 <td>Discord: @apex_fade_vip</td>
 </tr>
@@ -40,9 +40,8 @@
 <td>Filipe</td>
 <td>
 
-+46765887954
+N/A
 
-+351927372680
 </td>
 <td>gusrosafi@student.gu.se</td>
 <td>Discord: @lipex999999</td>
